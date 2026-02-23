@@ -1,0 +1,60 @@
+{
+  "intents": [
+    {
+      "tag": "admission",
+      "patterns": [
+        "How can I get admission?",
+        "What is the process to apply?",
+        "Admission procedure?"
+      ],
+      "responses": [
+        "Visit our website and fill out the admission form.",
+        "You can apply through our online portal."
+      ]
+    },
+    {
+      "tag": "courses",
+      "patterns": [
+        "What courses are offered?",
+        "List of available programs?",
+        "What programs do you have?"
+      ],
+      "responses": [
+        "We offer B.Tech, M.Tech, MBA and other programs."
+      ]
+    },
+    {
+      "tag": "fees",
+      "patterns": [
+        "What is the fee structure?",
+        "How much is the tuition?",
+        "College fees?"
+      ],
+      "responses": [
+        "The average fee is ₹1,00,000 per year."
+      ]
+    },
+    {
+      "tag": "hostel",
+      "patterns": [
+        "Do you have hostel facilities?",
+        "Is hostel available?",
+        "Hostel information?"
+      ],
+      "responses": [
+        "Yes, we provide hostel facilities for both boys and girls."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "How can I contact you?",
+        "College contact number?",
+        "Where to reach out?"
+      ],
+      "responses": [
+        "You can call us at +91-1234567890 or email us at info@college.edu"
+      ]
+    }
+  ]
+}
